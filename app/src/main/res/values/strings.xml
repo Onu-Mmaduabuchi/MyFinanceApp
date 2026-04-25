@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">MyFinanceApp</string>
+    <string name="profile_image">Profile Image</string>
+    <string name="your_balance">Your Balance</string>
+    <string name="balance">70,987,789,567.98</string>
+    <string name="deposit">Deposit</string>
+    <string name="withdraw">Withdraw</string>
+    <string name="add_card">Add Card</string>
+    <string name="view_all">View all</string>
+    <string name="card_number">1234 5678 9012 0419</string>
+    <string name="total">Total</string>
+    <string name="income_label">Income</string>
+    <string name="income_bal">3,546.21</string>
+    <string name="expense_label">Expense</string>
+    <string name="expense_bal">1,345.21</string>
+</resources>
